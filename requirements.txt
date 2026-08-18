@@ -1,0 +1,6 @@
+paddlepaddle
+numpy
+pandas
+Pillow
+opencv-python
+matplotlib

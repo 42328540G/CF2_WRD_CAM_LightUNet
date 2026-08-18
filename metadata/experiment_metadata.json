@@ -1,0 +1,29 @@
+{
+  "project_title": "CAM-Threshold-Guided Weakly Supervised Lesion Segmentation and Relative Lesion-Burden Stratification of Wheat Stripe Rust Using CF2-WRD and Light-UNet",
+  "authors": [
+    {"name": "Bojian Guo", "affiliation_id": 1},
+    {"name": "Xin LI", "affiliation_id": 2},
+    {"name": "Temirbaeva Nazgul Ismanovna", "affiliation_id": 3, "corresponding": true, "email": "Kissia2009@mail.ru"}
+  ],
+  "dataset": {
+    "total_images": 34694,
+    "train": 27834,
+    "validation": 3430,
+    "test": 3430,
+    "class_codes": 87
+  },
+  "models": {
+    "classifier": "CF2-WRD",
+    "segmenter": "Light-UNet"
+  },
+  "key_results": {
+    "classifier_validation_accuracy": 0.8776,
+    "classifier_test_accuracy": 0.8711,
+    "best_cam_threshold_by_validation_miou": 0.40,
+    "best_validation_miou": 0.6584,
+    "best_validation_dice": 0.7101,
+    "best_validation_lesion_iou": 0.5555,
+    "descriptive_cam_operating_threshold": 0.45,
+    "descriptive_probability_threshold": 0.80
+  }
+}

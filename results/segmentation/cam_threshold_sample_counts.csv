@@ -1,0 +1,5 @@
+﻿CAM_threshold,initial_samples,retained_samples,excluded_masks_lt50,empty_masks,source_note
+0.4,27834,27803,31,20,Recovered from AI Studio train_pseudo_records summary
+0.45,27834,27774,60,28,Recovered from experiment record supplied by authors
+0.5,27834,27744,90,45,Recovered from AI Studio train_pseudo_records summary
+0.55,27834,27695,139,78,Recovered from AI Studio train_pseudo_records summary

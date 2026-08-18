@@ -1,0 +1,13 @@
+module,metric,value
+CF2-WRD classification,Best validation accuracy,0.8776
+CF2-WRD classification,Test accuracy,0.8711
+CAM pseudo-label generation,CAM threshold,0.45
+CAM pseudo-label generation,Filtered pseudo-label samples,27774.0
+Light U-Net segmentation,Best epoch,17.0
+Light U-Net segmentation,Validation lesion IoU,0.5136
+Light U-Net segmentation,Validation Dice,0.6739
+Light U-Net segmentation,Validation mIoU,0.649
+Severity estimation,Segmentation probability threshold,0.8
+Severity estimation,q25 severity (%),15.7567
+Severity estimation,q50 severity (%),27.7772
+Severity estimation,q75 severity (%),37.6485
